@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.logo-box {
+  background: white;
+  padding: 35px 45px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.logo-circle {
+  width: 130px;
+  height: 130px;
+  background: #1e88e5;
+  border-radius: 50%;
+  margin: auto;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.shield {
+  font-size: 65px;
+  color: white;
+}
+
+.check {
+  position: absolute;
+  bottom: 15px;
+  right: 18px;
+  background: #4caf50;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+h1 {
+  margin-top: 18px;
+  margin-bottom: 5px;
+  font-size: 22px;
+  color: #222;
+  letter-spacing: 1px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 16px;
+  color: #555;
+  font-weight: normal;
+  letter-spacing: 2px;
+}
